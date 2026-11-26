@@ -17,6 +17,10 @@ def pridat_ukol():
 
 
 def zobrazit_ukoly():
+    if ukoly == []:
+        print("Seznam úkolů je prázdný.")
+        return
+    
     print("Seznam úkolů:")
     cislo = 1
 

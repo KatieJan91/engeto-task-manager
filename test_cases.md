@@ -37,7 +37,7 @@ Ověřit, že volba `2` zobrazí uložené úkoly.
 
 **Vstupní podmínky**  
 Program běží a zobrazuje hlavní menu. V seznamu je jeden úkol
-s názvem `uklidit chodbu` a popisem `vysát, utřít prach, poklidit věci`.
+s názvem `Uklidit chodbu` a popisem `vysát, utřít prach, poklidit věci`.
 
 **Kroky testu**
 
@@ -50,7 +50,7 @@ Poté znovu zobrazí hlavní menu a čeká na další volbu.
 
 **Skutečný výsledek**  
 Program pod nadpisem `Seznam úkolů:` vypsal
-`1. uklidit chodbu - vysát, utřít prach, poklidit věci`.
+`1. Uklidit chodbu - vysát, utřít prach, poklidit věci`.
 Poté znovu zobrazil hlavní menu a čekal na další volbu.
 
 **Stav**  
@@ -68,7 +68,7 @@ Ověřit, že volba `3` otevře výběr úkolu k odstranění.
 
 **Vstupní podmínky**  
 Program běží a zobrazuje hlavní menu. V seznamu je jeden úkol
-s názvem `uklidit chodbu` a popisem `vysát, utřít prach, poklidit věci`.
+s názvem `Uklidit chodbu` a popisem `vysát, utřít prach, poklidit věci`.
 
 **Kroky testu**
 
@@ -81,7 +81,7 @@ Program zobrazí uložený úkol pod číslem `1` a výzvu
 `Zadejte číslo úkolu, který chcete odstranit:`. Poté čeká na zadání čísla.
 
 **Skutečný výsledek**  
-Program vypsal `1. uklidit chodbu - vysát, utřít prach, poklidit věci`
+Program vypsal `1. Uklidit chodbu - vysát, utřít prach, poklidit věci`
 a zobrazil výzvu `Zadejte číslo úkolu, který chcete odstranit:`.
 
 **Stav**  
@@ -106,12 +106,10 @@ Program běží a zobrazuje hlavní menu.
 2. Na výzvu `Vyberte možnost (1-4):` zadej `4` a stiskni Enter.
 
 **Očekávaný výsledek**  
-Program zobrazí hlášku `Konec programu.` a ukončí se.
-Hlavní menu se už znovu nezobrazí.
+Program zobrazí hlášku `Konec programu.` a ukončí se. Hlavní menu se už znovu nezobrazí.
 
 **Skutečný výsledek**  
-Program vypsal `Konec programu.` a v terminálu se znovu objevila
-příkazová řádka PowerShellu. Hlavní menu se už nezobrazilo.
+Program vypsal `Konec programu.` Hlavní menu se už nezobrazilo.
 
 **Stav**  
 Pass
@@ -291,12 +289,12 @@ Program je nově spuštěný, zobrazuje hlavní menu a seznam úkolů je prázdn
 2. Zkontroluj výpis seznamu a návrat do hlavního menu.
 
 **Očekávaný výsledek**  
-Program nezobrazí žádný očíslovaný úkol. Znovu vypíše hlavní menu
-a čeká na další volbu.
+Program vypíše `Seznam úkolů je prázdný.` a nezobrazí žádný
+očíslovaný úkol. Poté znovu zobrazí hlavní menu a čeká na další volbu.
 
 **Skutečný výsledek**  
-Po volbě `2` program zobrazil nadpis `Seznam úkolů:` bez očíslovaných
-položek. Poté program znovu zobrazil hlavní menu a čekal na další volbu.
+Po volbě `2` program vypsal `Seznam úkolů je prázdný.`
+Poté znovu zobrazil hlavní menu a čekal na další volbu.
 
 **Stav**  
 Pass
@@ -423,23 +421,28 @@ Ověřit, že po odstranění jediného zbývajícího úkolu je seznam prázdn�
 
 **Vstupní podmínky**  
 Program běží a zobrazuje hlavní menu. V seznamu je právě jeden úkol
-`Úklid chodby` s popisem `vysát, utřít prach, poklidit věci`.
+`úklid chodby` s popisem `vysát, uklidit, utřít prach`.
 
 **Kroky testu**
 
 1. V hlavním menu zadej `3` a stiskni Enter.
-2. Na výzvu k zadání čísla úkolu zadej `1` a stiskni Enter.
-3. Po návratu do hlavního menu zadej `2` a stiskni Enter.
-4. Zkontroluj, že výpis neobsahuje žádný úkol.
+2. Ověř, že se zobrazí jediný uložený úkol pod číslem `1`.
+3. Na výzvu k zadání čísla úkolu zadej `1` a stiskni Enter.
+4. Po návratu do hlavního menu zadej `2` a stiskni Enter.
+5. Zkontroluj hlášku o prázdném seznamu a návrat do hlavního menu.
 
 **Očekávaný výsledek**  
-Program potvrdí odstranění úkolu `Úklid chodbu` a vrátí se do menu.
-Po volbě `2` nezobrazí žádný očíslovaný úkol a znovu vypíše hlavní menu.
+Program vypíše `Úkol 'úklid chodby' byl odstraněn.`
+a vrátí se do hlavního menu.
+Po volbě `2` vypíše `Seznam úkolů je prázdný.`, nezobrazí žádný
+očíslovaný úkol a znovu zobrazí hlavní menu.
 
 **Skutečný výsledek**  
-Program vypsal `Úkol 'Úklid chodby' byl odstraněn.` a vrátil se do hlavního menu.
-Po volbě `2` zobrazil nadpis `Seznam úkolů:` bez očíslovaných položek.
-Poté znovu zobrazil hlavní menu a čekal na další volbu.
+Program zobrazil jediný uložený úkol pod číslem `1`.
+Po zadání čísla `1` vypsal `Úkol 'úklid chodby' byl odstraněn.`
+a vrátil se do hlavního menu.
+Po volbě `2` vypsal `Seznam úkolů je prázdný.`
+a znovu zobrazil hlavní menu, kde čekal na další volbu.
 
 **Stav**  
 Pass
